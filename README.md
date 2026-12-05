@@ -14,6 +14,17 @@ dotnet run --project src/Cms.Api
 curl http://localhost:5080/health
 ```
 
+The admin UI lives in `src/Cms.Admin` (Vite + React + TypeScript, Node.js 22.22+):
+
+```bash
+cd src/Cms.Admin
+npm install
+npm run dev                    # http://localhost:5173, proxies API calls to :5080
+```
+
+See [`src/Cms.Admin/README.md`](src/Cms.Admin/README.md) for its scripts and how the typed API
+client is generated from the API's OpenAPI document.
+
 ## Repository layout
 
 ```
@@ -24,6 +35,7 @@ Directory.Packages.props         Central package management: all NuGet versions 
 .editorconfig                    Code style and analyzer severities
 
 src/
+  Cms.Admin/                     Admin UI (React SPA, npm project; not part of Cms.slnx)
   Cms.Api/                       The host. Composes the modules, owns cross-cutting HTTP setup
     ModuleCatalog.cs             The list of modules the host loads
   Cms.SharedKernel/              Small set of building blocks every module may use
