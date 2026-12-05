@@ -1,0 +1,14 @@
+<Project>
+  <Import Project="$([MSBuild]::GetPathOfFileAbove('Directory.Build.props', '$(MSBuildThisFileDirectory)../'))" />
+
+  <!--
+    Every module gets the same shape: it may depend on Cms.SharedKernel only.
+    Architecture tests (tests/Cms.ArchitectureTests) fail the build if a module references another module.
+  -->
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="$(MSBuildThisFileDirectory)../Cms.SharedKernel/Cms.SharedKernel.csproj" />
+    <InternalsVisibleTo Include="$(AssemblyName).Tests" />
+    <InternalsVisibleTo Include="Cms.ArchitectureTests" />
+  </ItemGroup>
+</Project>

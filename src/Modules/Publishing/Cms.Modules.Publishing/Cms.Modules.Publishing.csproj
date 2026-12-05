@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Cms.Modules.Publishing</RootNamespace>
+  </PropertyGroup>
+
+</Project>

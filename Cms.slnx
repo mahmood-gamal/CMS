@@ -1,0 +1,32 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Cms.Api/Cms.Api.csproj" />
+    <Project Path="src/Cms.SharedKernel/Cms.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/ContentModeling/">
+    <Project Path="src/Modules/ContentModeling/Cms.Modules.ContentModeling/Cms.Modules.ContentModeling.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Delivery/">
+    <Project Path="src/Modules/Delivery/Cms.Modules.Delivery/Cms.Modules.Delivery.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Entries/">
+    <Project Path="src/Modules/Entries/Cms.Modules.Entries/Cms.Modules.Entries.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Identity/">
+    <Project Path="src/Modules/Identity/Cms.Modules.Identity/Cms.Modules.Identity.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Media/">
+    <Project Path="src/Modules/Media/Cms.Modules.Media/Cms.Modules.Media.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Publishing/">
+    <Project Path="src/Modules/Publishing/Cms.Modules.Publishing/Cms.Modules.Publishing.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Webhooks/">
+    <Project Path="src/Modules/Webhooks/Cms.Modules.Webhooks/Cms.Modules.Webhooks.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Cms.ArchitectureTests/Cms.ArchitectureTests.csproj" />
+    <Project Path="tests/Cms.SharedKernel.Tests/Cms.SharedKernel.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Cms.SharedKernel.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../../src/Cms.SharedKernel/Cms.SharedKernel.csproj" />
+  </ItemGroup>
+
+</Project>

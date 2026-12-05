@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <RootNamespace>Cms.Api</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Cms.SharedKernel/Cms.SharedKernel.csproj" />
+    <ProjectReference Include="../Modules/ContentModeling/Cms.Modules.ContentModeling/Cms.Modules.ContentModeling.csproj" />
+    <ProjectReference Include="../Modules/Delivery/Cms.Modules.Delivery/Cms.Modules.Delivery.csproj" />
+    <ProjectReference Include="../Modules/Entries/Cms.Modules.Entries/Cms.Modules.Entries.csproj" />
+    <ProjectReference Include="../Modules/Identity/Cms.Modules.Identity/Cms.Modules.Identity.csproj" />
+    <ProjectReference Include="../Modules/Media/Cms.Modules.Media/Cms.Modules.Media.csproj" />
+    <ProjectReference Include="../Modules/Publishing/Cms.Modules.Publishing/Cms.Modules.Publishing.csproj" />
+    <ProjectReference Include="../Modules/Webhooks/Cms.Modules.Webhooks/Cms.Modules.Webhooks.csproj" />
+  </ItemGroup>
+
+</Project>
